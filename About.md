@@ -12,13 +12,17 @@ For advanced usage check [pckg/skeleton](https://github.com/pckg/skeleton).
 # Dependencies
 Package depends on several composer packages:
  - pckg/concept
- - pckg/collection
+ - pckg/database
  - pckg/cache
  - pckg/locale
+ - pckg/manager
+ - pckg/htmlbuilder
 
 And some optional packages
+ - twig/twig - for templating
+ - filp/whoops - exception handling
  - maximebf/debugbar - for better debugging experience on frontend when developing web applications 
- - fzaninotto/faker - for automatic tests and dummy data retrieval
+ - rollbar/rollbar - exception reporting
 
 # Flow:
  - create environment (dev, prod, test)
@@ -34,3 +38,7 @@ Test can be run with codeception
 
     $ cp ./codeception.sample.yml ./codeception.yml
     $ codecept run
+
+Or with console
+
+    $ php console project:test
