@@ -7,7 +7,7 @@ For standalone usage simply require pckg/database in composer.
 
 For advanced usage check [pckg/skeleton](https://github.com/pckg/skeleton).
 
-    $ composer create-project pckg/skeleton .
+    $ composer create-project pckg/skeleton . -s dev
 
 # Dependencies
 Package depends on several composer packages:
